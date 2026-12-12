@@ -316,12 +316,12 @@ const team = [
     bio: "Handles digital operations at Siara Properties.",
     img: rajeshImg,
   },
-  {
-    name: "Mr Deepak Shivhare",
-    role: "Co - Founder",
-    bio: "15+ years of experience. Expert in client relations and operations, responsible for making every deal seamless.",
-    img: priyaImg,
-  },
+  // {
+  //   name: "Mr Deepak Shivhare",
+  //   role: "Co - Founder",
+  //   bio: "15+ years of experience. Expert in client relations and operations, responsible for making every deal seamless.",
+  //   img: priyaImg,
+  // },
   // {
   //   name: "Amit Patel",
   //   role: "Property Advisor",
